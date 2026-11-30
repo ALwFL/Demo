@@ -9,7 +9,7 @@ Mit Git wird der Source Code einer Applikation in einem **Repository** verwaltet
 - Repositories können öffentlich zugänglich ("Public") oder nur mit Einladung einsehbar sein ("Private"). Für das Programmierprojekt wählen wir "Private".
 - Bei "Add README" "On" anwählen. Ein README ist eine Datei, die ein Projekt kurz vorstellt und erklärt, wie man es nutzt oder einrichtet.
 
-![Create Repo](assets/create_repo.png)
+![Create Repo](img/create_repo.png)
 
 ## Schritt 2: Gruppenmitglieder in das Repository einladen
 _Muss nur von einer Person der Gruppe gemacht werden_
@@ -17,7 +17,7 @@ _Muss nur von einer Person der Gruppe gemacht werden_
 - Unter "Collaborators" - "Add people" können die anderen Gruppenmitglieder und die Lehrperson "RouLee" hinzugefügt werden.
 - Die hinzugefügten Personen sollten nun eine Einladung per Email erhalten haben
 
-![Add colaborators](assets/add_colaborators.png)
+![Add colaborators](img/add_colaborators.png)
 
 ## Schritt 3: Repository lokal clonen
 - Wenn ein Laptop verwendet wird: Falls noch nicht vorhanden, [Visual Studio Code](https://code.visualstudio.com/download) herunterladen & öffnen. 
@@ -39,7 +39,7 @@ Falls eine Fehlermeldung erscheint: [Git installieren](https://git-scm.com/insta
 - Mit einem Klick auf "Commit" wird ein Commit erstellt
 - Mit "Sync Changes" werden alle neuen Commits auf GitHub übertragen. Dies nennt man **Git Push**.
 
-![Create Commit](assets/create_commit.png)
+![Create Commit](img/create_commit.png)
 
 ## Schritt 5: Verifizieren, dass Änderungen auf GitHub übernommen wurden
 - Auf GitHub zum erstellten Repository navigieren und überprüfen, ob neu erstellte Commits sichtbar sind
@@ -52,7 +52,7 @@ Wenn mehrere Personen am gleichen Projekt arbeiten, kann das bisherige Vorgehen 
 
 In Visual Studio Code kann unter "Source Control" über das Kontextmenu ("...") ein neuer Branch erstellt werden.
 
-![Create Branch](assets/create_branch.png)
+![Create Branch](img/create_branch.png)
 
 Der aktuell ausgewählte Branch ist jeweils unten links sichtbar. Commits die jetzt erstellt werden, sind nur auf diesem Branch vorhanden. Wenn die Funktionalität  abgeschlossen ist, kann der Branch über das Kontextmenu über "Merge..." in den Hauptbranch ("main") **gemerged** werden.
 
