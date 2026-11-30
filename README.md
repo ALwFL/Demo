@@ -14,7 +14,7 @@ Mit Git wird der Source Code einer Applikation in einem **Repository** verwaltet
 ## Schritt 2: Gruppenmitglieder in das Repository einladen
 _Muss nur von einer Person der Gruppe gemacht werden_
 - Auf GitHub auf das neu erstellte Repository navigieren und oben "Settings" anwählen
-- Unter "Collaborators" - "Add people" können die anderen Gruppenmitglieder und die Lehrperson "RouLee" hinzugefügt werden.
+- Unter "Collaborators" - "Add people" können die anderen Gruppenmitglieder und Ihre Lehrperson mit dem Usernamen "**ALwFL**" hinzugefügt werden.
 - Die hinzugefügten Personen sollten nun eine Einladung per Email erhalten haben
 
 ![Add colaborators](img/add_colaborators.png)
